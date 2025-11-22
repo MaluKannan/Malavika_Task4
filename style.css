@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #e9f2ff;   
+    color: #1b1f3b;       
+}
+
+h1, h2 {
+    color: #0d47a1;        
+}
+
+img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+header {
+    text-align: center;
+    background: rgb(92, 175, 243);
+    padding: 20px;
+    border-bottom: 2px solid #90caf9; 
+}
+
+.profile {
+    display: flex;
+    flex-direction: column;   
+    justify-content: center;
+    align-items: center;      
+    gap: 20px;
+    padding: 20px 10%; 
+    background: #bbdefb;      
+    border-radius: 10px;
+    margin: 20px 10%;
+}
+
+.profile img {
+     width: 180px;
+
+    height: auto;
+
+    border-radius: 50%;     
+    border: 4px solid #2196f3;
+    
+    object-fit: contain;
+    background: white;      
+    padding: 5px;   
+}
+
+
+
+.hobby-cards {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1 1 200px;
+    background: #e3f2fd;      
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid #64b5f6; 
+}
+
+.gallery {
+    padding: 20px 10%;
+}
+
+.gallery-grid {
+    display: grid; 
+    gap: 20px;
+
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.gallery-item {
+    background: #ffffff;
+    border: 1px solid #90caf9;   
+    border-radius: 8px;
+    padding: 10px;
+    text-align: center;
+    box-shadow: 0px 2px 6px rgba(33, 150, 243, 0.15);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;       
+    border-radius: 6px;
+}
+
+.gallery-item p {
+    margin-top: 10px;
+    color: #0d47a1;           
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #bbdefb;       
+    border-top: 2px solid #90caf9;
+    margin-top: 20px;
+    color: #0d47a1;
+}
